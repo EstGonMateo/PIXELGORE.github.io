@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💀 PIXEL GORE 🩸 | La Matanza Asimétrica</title>
+
+    <body>
+
+        <img src="images/img2.jpg" width="1050" height="250" alt="">
+        
+        
+    </body>
+
+    <style>
+        /* ==================================== */
+        /* == ESTILOS GENERALES Y FUENTES == */
+        /* ==================================== */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #0d0d0d; /* Fondo Negro Profundo */
+            color: #f0f0f0; /* Texto Blanco/Gris Claro */
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Título Principal de la Revista */
+        .magazine-title {
+            font-family: 'Georgia', serif; 
+            font-size: 3.5em;
+            text-align: center;
+            color: #e50000; /* Rojo Sangre */
+            text-shadow: 2px 2px 5px rgba(229, 0, 0, 0.5);
+            margin-bottom: 5px;
+            padding-top: 10px;
+        }
+
+        
+        
+        /* Efecto de Ruido Visual/VHS */
+        .vhs-effect::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: repeating-linear-gradient(
+                0deg,
+                rgba(0, 0, 0, 0.1),
+                rgba(255, 255, 255, 0.05) 1px,
+                transparent 2px
+            );
+            pointer-events: none;
+            opacity: 0.07;
+            z-index: -1;
+        }
+
+        /* ==================================== */
+        /* == PORTADA Y HERO SECTION == */
+        /* ==================================== */
+        .hero-section {
+            background: url('https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/08/texas-chainsaw-vs-friday-the-13th.jpg') no-repeat center center/cover;
+            height: 500px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.8);
+            margin-bottom: 40px;
+        }
+
+        
+
+        .hero-content h1 {
+            font-size: 2.5em;
+            color: #f0f0f0;
+            margin: 0 0 10px 0;
+            line-height: 1.1;
+        }
+
+        .hero-content {
+            background-color: rgba(0, 0, 0, 0.85);
+            padding: 30px 40px;
+            border: 5px solid #e50000;
+            max-width: 80%;
+        }
+
+        .hero-content h2 {
+            font-size: 1.2em;
+            color: #aaa;
+            margin: 0;
+        }
+
+
+        
+
+        /* ==================================== */
+        /* == SUMARIO DE LA EDICIÓN == */
+        /* ==================================== */
+        .sumario {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #555;
+        }
+
+        .sumario h3 {
+            font-size: 1.8em;
+            color: #e50000;
+            text-transform: uppercase;
+            border-bottom: 1px solid #e50000;
+            padding-bottom: 5px;
+            margin-bottom: 30px;
+        }
+
+        .sumario-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .sumario-table th, .sumario-table td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #222;
+        }
+
+        .sumario-table th {
+            background-color: #222;
+            color: #e50000;
+            text-transform: uppercase;
+            font-size: 0.9em;
+        }
+
+        .sumario-section {
+            font-weight: bold;
+            color: #f0f0f0;
+            width: 15%;
+        }
+
+        .sumario-title a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .sumario-title a:hover {
+            color: #e50000;
+            text-decoration: underline;
+        }
+
+        .sumario-desc {
+            font-size: 0.9em;
+            color: #aaa;
+        }
+
+        /* ==================================== */
+        /* == SECCIONES DE ARTÍCULOS == */
+        /* ==================================== */
+        .section-header {
+            border-left: 5px solid #e50000;
+            padding-left: 15px;
+            margin-top: 50px;
+            margin-bottom: 20px;
+        }
+
+        .section-header h2 {
+            font-size: 2.2em;
+            color: #e50000;
+            margin: 0;
+        }
+        
+        /* Análisis - Cards */
+        .game-comparison {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .game-card {
+            flex: 1;
+            padding: 20px;
+            background-color: #1a1a1a;
+            border-radius: 5px;
+            border-left: 5px solid #e50000;
+        }
+
+        .game-card h3 {
+            color: #fff;
+            font-size: 1.5em;
+            margin-top: 0;
+            border-bottom: 1px dashed #555;
+            padding-bottom: 10px;
+        }
+        
+        .game-card strong {
+            color: #e50000;
+        }
+        
+        /* Tablas Comparativas */
+        .analysis-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 30px;
+        }
+        
+        .analysis-table th, .analysis-table td {
+            padding: 12px;
+            border: 1px solid #333;
+            text-align: left;
+        }
+        
+        .analysis-table th {
+            background-color: #333;
+            color: #e50000;
+            font-size: 0.9em;
+            text-transform: uppercase;
+        }
+
+        .analysis-table tr:nth-child(odd) {
+            background-color: #151515;
+        }
+
+        .analysis-table tr:hover {
+            background-color: #2a2a2a;
+        }
+        
+        .f13-cell { color: #87ceeb; } /* Azul para Jason */
+        .tcsm-cell { color: #d2691e; } /* Naranja/Marrón para Leatherface */
+        
+        /* Veredicto y Conclusiones */
+        .verdict-box {
+            margin-top: 40px;
+            padding: 20px;
+            background-color: #2c0000;
+            border: 2px solid #e50000;
+            border-radius: 5px;
+        }
+        
+        .verdict-box strong {
+            color: #fff;
+            font-size: 1.1em;
+        }
+        
+        .verdict-conclusion {
+            margin-top: 20px;
+            font-style: italic;
+            color: #ccc;
+        }
+
+        /* Sección Próximamente (Halloween) */
+        .halloween-section {
+            background-color: #1a1a1a;
+            padding: 30px;
+            border-radius: 5px;
+        }
+        
+        .halloween-section h3 {
+            color: #fff;
+            border-bottom: 2px dashed #444;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .halloween-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .detail-card {
+            background-color: #0d0d0d;
+            padding: 15px;
+            border-left: 3px solid #e50000;
+        }
+        
+        .detail-card strong {
+            color: #e50000;
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        .detail-card ul {
+            padding-left: 20px;
+        }
+        
+        /* Sección Especial Clásico */
+        .classic-section {
+            background-color: #151515;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        
+        .classic-quote {
+            margin-top: 20px;
+            padding: 15px;
+            border-left: 5px solid #87ceeb;
+            background-color: #0d0d0d;
+            font-style: italic;
+            color: #ccc;
+        }
+
+        /* Media Queries para responsividad */
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 1.8em;
+            }
+            .game-comparison {
+                flex-direction: column;
+            }
+            .analysis-table, .sumario-table {
+                font-size: 0.8em;
+            }
+            .sumario-section {
+                width: 25%;
+            }
+            .halloween-details {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body class="vhs-effect">
+    <div class="container">
+        <header>
+            <div class="magazine-title">💀 PIXEL GORE 🩸</div>
+        </header>
+
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1>EL NUEVO HORROR MULTIJUGADOR: Friday the 13th: The Game vs The Texas Chain Saw Massacre</h1>
+                <h2>¿Quién domina el género Slasher Asimétrico? Analizamos la motosierra y el machete en la nueva generación.</h2>
+            </div>
+        </section>
+
+        <section class="sumario">
+            <h3>Sumario de la Edición</h3>
+            <table class="sumario-table">
+                <thead>
+                    <tr>
+                        <th>Sección</th>
+                        <th>Título del Artículo</th>
+                        <th>Descripción Breve</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="sumario-section">Análisis</td>
+                        <td class="sumario-title"><a href="#analisis-principal">Enfrentados: Jason vs Leatherface</a></td>
+                        <td class="sumario-desc">Reseña y comparativa de los juegos multijugador asimétricos.</td>
+                    </tr>
+                    <tr>
+                        <td class="sumario-section">Especial Clásico</td>
+                        <td class="sumario-title"><a href="#especial-clasico">Los 8 Bits del Terror</a></td>
+                        <td class="sumario-desc">Un viaje a los juegos de Halloween y The Texas Chainsaw Massacre de Atari 2600.</td>
+                    </tr>
+                    <tr>
+                        <td class="sumario-section">Próximamente</td>
+                        <td class="sumario-title"><a href="#proximamente-halloween">El Regreso de Michael Myers</a></td>
+                        <td class="sumario-desc">Todo lo que se sabe del futuro videojuego de Halloween por los creadores de F13.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="analisis-principal">
+            <div class="section-header">
+                <h2>ANÁLISIS PRINCIPAL: Enfrentados: Jason vs Leatherface</h2>
+                <p>La Batalla del Slasher Asimétrico</p>
+            </div>
+            
+            <div class="game-comparison">
+                <div class="game-card">
+                    <h3>Friday the 13th: The Game</h3>
+                    <p><strong>Foco:</strong> La experiencia de ser Jason, las mecánicas de "teletransporte" y "cacería", y el icónico Campamento Crystal Lake.</p>
+                    <p><strong>Punto a destacar:</strong> El legado del juego, los problemas de licencias y el cierre inminente de sus servidores (mencionar el modo sin conexión).</p>
+                </div>
+                <div class="game-card">
+                    <h3>The Texas Chain Saw Massacre</h3>
+                    <p><strong>Foco:</strong> La novedad del 3 vs 4, la complejidad de jugar como La Familia Slaughter, y la atmósfera opresiva del film original.</p>
+                    <p><strong>Punto a destacar:</strong> El uso de habilidades de personajes, la gestión de recursos y la brutalidad fiel a la película.</p>
+                </div>
+            </div>
+
+            <h3>Cuadro Comparativo: Características Clave</h3>
+            <table class="analysis-table">
+                <thead>
+                    <tr>
+                        <th>Característica</th>
+                        <th>Friday the 13th: The Game</th>
+                        <th>The Texas Chain Saw Massacre</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>**Relación Asesinos/Supervivientes**</td>
+                        <td class="f13-cell">1 Asesino (Jason Voorhees) vs 7 Consejeros (Víctimas).</td>
+                        <td class="tcsm-cell">3 Asesinos (La Familia Slaughter) vs 4 Víctimas.</td>
+                    </tr>
+                    <tr>
+                        <td>**Naturaleza del Asesino**</td>
+                        <td class="f13-cell">Entidad Sobrenatural/Súper Humana (Jason), **juggernaut**.</td>
+                        <td class="tcsm-cell">Asesinos Humanos (Leatherface, Cook, Hitchhiker), comunes, dementes.</td>
+                    </tr>
+                    <tr>
+                        <td>**Jugabilidad del Asesino**</td>
+                        <td class="f13-cell">Poder y Caza Solitaria. Habilidades sobrenaturales (*teletransporte*, *Shift*).</td>
+                        <td class="tcsm-cell">Coordinación y Patrullaje. Trabajo en equipo de 3 asesinos.</td>
+                    </tr>
+                    <tr>
+                        <td>**Objetivo de las Víctimas**</td>
+                        <td class="f13-cell">Escapar o **Matar a Jason** (opción rara con Tommy Jarvis).</td>
+                        <td class="tcsm-cell">**Escape Solamente**. Sigilo crucial.</td>
+                    </tr>
+                    <tr>
+                        <td>**Tono y Atmósfera**</td>
+                        <td class="f13-cell">Slasher *Camp* / Película B: Diversión *gore* y caos.</td>
+                        <td class="tcsm-cell">Realismo Crudo y Claustrofobia: Tensión opresiva (film de 1974).</td>
+                    </tr>
+                    <tr>
+                        <td>**Motor Gráfico**</td>
+                        <td class="f13-cell">Unreal Engine 4.</td>
+                        <td class="tcsm-cell">Unreal Engine 5 (presentación visual moderna).</td>
+                    </tr>
+                    <tr>
+                        <td>**Estado Actual del Juego**</td>
+                        <td class="f13-cell">Desarrollo Finalizado/Servidores en Cierre. Problemas de licencias.</td>
+                        <td class="tcsm-cell">Actualmente Activo. Planes de soporte continuo con base legal sólida.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Resumen de las Diferencias Clave</h3>
+            <p><strong>Número de Asesinos:</strong> F13 fue el clásico 1 vs 7. TCSM innova con el formato **3 vs 4**, cambiando por completo la dinámica del juego, requiriendo coordinación de equipo.</p>
+            <p><strong>Poder del Asesino:</strong> Jason es un juggernaut casi imparable. Los miembros de la Familia Slaughter son fuertes, pero humanos, lo que permite más oportunidades para "aturdir" y escapar en TCSM.</p>
+            <p><strong>Tensión y Sigilo:</strong> TCSM prioriza el **sigilo** y la gestión de ruido desde el principio (especialmente en el sótano) y tiene una atmósfera más cruda.</p>
+            <p><strong>Licencias y Longevidad:</strong> F13 tuvo que detener su desarrollo por problemas legales. TCSM tiene una base de licencias más sólida, prometiendo mayor contenido futuro.</p>
+            
+            
+
+            <h4>1. Cuadro de Esencia de la Película</h4>
+            <table class="analysis-table">
+                <thead><tr><th>Aspecto</th><th>Friday the 13th: The Game</th><th>The Texas Chain Saw Massacre</th><th>Veredicto de Esencia</th></tr></thead>
+                <tbody>
+                    <tr>
+                        <td>Jason Voorhees</td>
+                        <td class="f13-cell">Capturado de manera brillante como **juggernaut** sobrenatural.</td>
+                        <td></td>
+                        <td class="f13-cell">**F13 gana.** Convirtió a Jason en la fuerza imparable que es.</td>
+                    </tr>
+                    <tr>
+                        <td>Atmósfera</td>
+                        <td>Buena, pero más "película B" (*campy* y *gore*).</td>
+                        <td class="tcsm-cell">Excepcional, cruda y **opresiva**. Recrea el tono visceral de 1974.</td>
+                        <td class="tcsm-cell">**TCSM gana.** Clavó la tensión y el terror psicológico.</td>
+                    </tr>
+                    <tr>
+                        <td>Sistema de Caza</td>
+                        <td>1 vs 7. Caza sencilla: Jason busca, los consejeros huyen.</td>
+                        <td class="tcsm-cell">3 vs 4 (**La Familia**). Refleja la idea de una familia organizada cazando (El Abuelo, etc.).</td>
+                        <td class="tcsm-cell">**TCSM gana.** Refleja mejor el elemento de "familia caníbal organizada".</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p class="verdict-conclusion" style="margin-top: 10px;">**Conclusión de la Esencia:** *The Texas Chain Saw Massacre* se lleva una ligera ventaja al capturar la **atmósfera opresiva** y el elemento de la **caza familiar organizada**, que es la verdadera esencia de su película.</p>
+
+            <h4>2. Cuadro de Experiencia de Juego Más Aterradora</h4>
+            <table class="analysis-table">
+                <thead><tr><th>Aspecto</th><th>Friday the 13th: The Game</th><th>The Texas Chain Saw Massacre</th><th>Veredicto de Terror</th></tr></thead>
+                <tbody>
+                    <tr>
+                        <td>Fuente del Miedo</td>
+                        <td>Poder y Choque. Miedo a la aniquilación y *jumpscares*.</td>
+                        <td class="tcsm-cell">**Tensión y Vulnerabilidad.** Riesgo constante de ser emboscado por tres asesinos.</td>
+                        <td class="tcsm-cell">**TCSM gana.**</td>
+                    </tr>
+                    <tr>
+                        <td>Mecánicas de Juego</td>
+                        <td>Los supervivientes pueden **matar a Jason** (bajo condiciones), reduciendo el terror final.</td>
+                        <td class="tcsm-cell">Los supervivientes **solo pueden escapar**. La imposibilidad de defenderse aumenta la desesperación.</td>
+                        <td class="tcsm-cell">**TCSM gana.**</td>
+                    </tr>
+                    <tr>
+                        <td>Comienzo de la Partida</td>
+                        <td>Comienzo estándar en el campamento.</td>
+                        <td class="tcsm-cell">Comienzo en el **sótano**, un entorno oscuro y claustrofóbico con Leatherface patrullando.</td>
+                        <td class="tcsm-cell">**TCSM gana.**</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p class="verdict-conclusion" style="margin-top: 10px;">**Conclusión del Terror:** *The Texas Chain Saw Massacre* es consistentemente **más aterrador**. Su enfoque en el sigilo y la indefensión de la víctima crea una tensión constante superior.</p>
+            
+            <h4>3. Cuadro de Duración (Longevidad)</h4>
+            <table class="analysis-table">
+                <thead><tr><th>Aspecto</th><th>Friday the 13th: The Game</th><th>The Texas Chain Saw Massacre</th><th>Veredicto de Duración</th></tr></thead>
+                <tbody>
+                    <tr>
+                        <td>Soporte de Contenido</td>
+                        <td>Malo. Desarrollo detenido por **problemas legales** de la licencia.</td>
+                        <td class="tcsm-cell">Bueno (hasta ahora). Derechos claros del guionista original, permitiendo expansión de contenido.</td>
+                        <td class="tcsm-cell">**TCSM gana.**</td>
+                    </tr>
+                    <tr>
+                        <td>Variedad de Jugabilidad</td>
+                        <td>El 1 vs 7 se volvió repetitivo.</td>
+                        <td class="tcsm-cell">El **3 vs 4** y las múltiples habilidades de personajes ofrecen mayor **complejidad estratégica** y rejugabilidad.</td>
+                        <td class="tcsm-cell">**TCSM gana.**</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p class="verdict-conclusion" style="margin-top: 10px;">**Conclusión de la Duración:** *The Texas Chain Saw Massacre* tiene el potencial de ser **mucho más duradero** que *F13* debido a su diseño asimétrico más complejo y una base de licencias más estable.</p>
+
+
+            <div class="verdict-box">
+                <h3>VEREDICTO FINAL OBJETIVO</h3>
+                <p><strong>The Texas Chain Saw Massacre es objetivamente el mejor juego.</strong></p>
+                <p class="verdict-conclusion">
+                    Ofreció una experiencia **más aterradora**, capturó la **esencia de su película slasher de forma más profunda** (atmósfera, sigilo y caza familiar) y, lo más importante, tiene una estructura y base legal que prometen una **mayor longevidad** que su predecesor.
+                </p>
+            </div>
+        </section>
+        
+        <section id="especial-clasico">
+            <div class="section-header">
+                <h2>ESPECIAL CLÁSICO: Los 8 Bits del Terror</h2>
+                <p>Cuando Halloween y Texas Asustaban en Atari</p>
+            </div>
+            
+            <div class="classic-section">
+                <p><strong>Artículo Histórico:</strong> Analiza los primitivos pero influyentes juegos de Atari 2600 de 1982 (The Texas Chain Saw Massacre) y 1983 (Halloween).</p>
+                
+                <h4>Detalles:</h4>
+                <ul>
+                    <li>**The Texas Chain Saw Massacre:** El juego fue controversial por poner al jugador en el rol de **Leatherface**.</li>
+                    <li>**Halloween:** Uso rudimentario de la tensión, con el "asesino sin rostro" y la música icónica.</li>
+                </ul>
+                
+                <p class="classic-quote">
+                    **Cita de la época:** "El simple sonido de la caja de música en Halloween era suficiente para poner la piel de gallina en 1983."
+                </p>
+            </div>
+        </section>
+
+        <section id="proximamente-halloween" class="halloween-section">
+            <div class="section-header">
+                <h2>PRÓXIMAMENTE / EXCLUSIVAS: El Regreso de Michael Myers</h2>
+                <p>La Próxima Amenaza en el Género por los Creadores de F13</p>
+            </div>
+            
+            <p>El próximo videojuego de **Halloween** es un proyecto muy esperado, especialmente porque involucra a los desarrolladores detrás de *Friday the 13th: The Game* y *The Texas Chain Saw Massacre* (**IllFonic** y **Gun Interactive**).</p>
+            
+            <h3>Resumen de lo que se sabe:</h3>
+            <div class="halloween-details">
+                
+                <div class="detail-card">
+                    <strong>1. Desarrolladores y Motor</strong>
+                    IllFonic & Gun Interactive. Desarrollado en **Unreal Engine 5**.
+                </div>
+                
+                <div class="detail-card">
+                    <strong>2. Fecha Rumoreada y Plataformas</strong>
+                    Se espera su lanzamiento en **2026**. Plataformas: PC (Steam, EGS), PS5, Xbox Series X/S.
+                </div>
+                
+                <div class="detail-card">
+                    <strong>3. Modos de Juego Confirmados</strong>
+                    <ul>
+                        <li>Multijugador Asimétrico (1v4).</li>
+                        <li>**Modo Historia/Un Jugador (Novedad):** Experiencia narrativa a través de los ojos de Michael Myers.</li>
+                    </ul>
+                </div>
+                
+                <div class="detail-card">
+                    <strong>4. Ambientación y Fidelidad</strong>
+                    Basado en la película original de **John Carpenter (1978)**. Se ha confirmado la **participación de Carpenter** en el proyecto.
+                </div>
+                
+                <div class="detail-card">
+                    <strong>5. Mecánicas Asimétricas</strong>
+                    El Asesino: Michael Myers ("The Shape"). Las Víctimas: Civiles buscando contactar a las autoridades. Énfasis en el **sigilo y la estrategia**.
+                </div>
+                
+                <div class="detail-card">
+                    <strong>6. Rumores Clave</strong>
+                    Fuertes rumores de que **Kane Hodder** (Jason/Leatherface) podría estar involucrado en la captura de movimientos para Michael Myers.
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <a href="https://example.com">PIXEL GORE</a> © 2025 by <a href="https://example.com">Esteban Gonzalo Mateo</a> is licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
+
+</body>
+</html>
